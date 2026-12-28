@@ -215,3 +215,12 @@ body { background:radial-gradient(ellipse at top left,#23332c,transparent 45%),v
 .quiz a { margin-left:10px; }
 .studio #alternative { margin:12px 8px 0 0; }
 @media(max-width:550px) { .sound-bars { display:none; } .daily-link { padding:16px; } .quiz .actions { flex-direction:column; } }
+.letters { margin-bottom:18px; }
+.letters p { margin:14px 0; color:var(--muted); }
+.letter-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(76px,1fr)); gap:8px; }
+.letter-grid button { font-size:1.25rem; padding:13px 5px; }
+.letter-grid button[aria-pressed=true] { background:#f5cda1; color:#142720; }
+#letter-example { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; background:#23382f; padding:20px; border-radius:14px; margin-bottom:18px; min-height:140px; }
+#letter-example strong { font:3.6rem/1 var(--serif); color:#ffcf9e; }
+#letter-example p { margin:8px 0 0; color:var(--ink); }
+@media(max-width:900px){.nav-wrap{flex-wrap:wrap}nav{flex-wrap:wrap}}

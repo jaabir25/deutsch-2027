@@ -78,7 +78,7 @@ function renderHome() {
       <div class="hero-copy"><p class="eyebrow"><span class="dot"></span> ${current ? date : now.getFullYear() < 2027 ? "JANUARY – DECEMBER 2027" : "YOUR 2027 STUDY YEAR"}</p>
       <h1>Hallo, 2027<span>.</span></h1>
       <p>One hour of German a day. Start with your first words and work toward real conversations by December.</p>
-      <a href="#practice/roadmap" class="hero-link">Explore your roadmap <span>↗</span></a></div>
+      <a class="hero-link" href="#alphabet">Start with the alphabet</a> &nbsp; <a href="#practice/roadmap" class="hero-link">Explore your roadmap <span>↗</span></a></div>
       <figure><img src="berlin.png" width="1536" height="1024" alt="Illustration of a red tram crossing a bridge in Berlin at sunrise"></figure>
     </section>
     <a class="daily-link" href="#challenge"><span class="sound-bars" aria-hidden="true">??????</span><span><strong>Daily listening challenge</strong><small>Five mystery words ? Part of your 15-minute listening block</small></span><strong>${data.challenge?.date === today ? "Best " + data.challenge.best + "/5" : "Play"} ?</strong></a>
@@ -296,7 +296,7 @@ function renderPractice(part) {
 
 function route(focus = false) {
   const [page, part] = location.hash.slice(1).split("/");
-  const pages = { home: renderHome, grammar: renderGrammar, vocabulary: renderVocabulary, practice: renderPractice, speaking: renderSpeaking, challenge: renderChallenge };
+  const pages = { home: renderHome, alphabet: renderAlphabet, grammar: renderGrammar, vocabulary: renderVocabulary, practice: renderPractice, speaking: renderSpeaking, challenge: renderChallenge };
   const name = Object.hasOwn(pages, page) ? page : "home";
   if (name !== "vocabulary") flashDeck = null;
   document.querySelectorAll("nav a").forEach(a => {
